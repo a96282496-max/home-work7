@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+}
+body{
+     background-color: #eef3f8;
+}
+
+.con1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: white;
+    border-radius: 30px;
+    font-family: "Montserrat", Arial, sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+.menu1 {
+    display: flex;
+    gap: 50px;
+}
+
+.menu1 p {
+    font-size: 14px;
+    color: #1f2230;
+}
+
+.right1 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.right1 p {
+    font-size: 14px;
+    color: #1f2230;
+}
+
+.btn1 {
+    padding: 10px 20px;
+    background-color: #2fb4f0;
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.img1{
+    display: none;
+}
+/* con2 */
+.con2 {
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+    font-family: "Montserrat", Arial, sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+.box2 {
+    width: 560px;
+}
+
+.box2 h2 {
+    font-size: 40px;
+    font-weight: 400;
+    color: #1f2230;
+   
+}
+
+.br {
+    color: #f15a29;
+}
+
+.it {
+   font-weight: 650;
+}
+
+.line2 {
+    width: 290px;
+    /* margin-top: 30px; */
+    border-top: 1px solid #d5dbe3;
+}
+
+.box2 p {
+    width: 300px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #1f2230;
+    
+}
+
+.btn2 {
+    width: 250px;
+    padding: 22px 0;
+    margin-top: 35px;
+    text-align: center;
+    background-color: #f15a29;
+    color: white;
+    border-radius: 40px;
+    font-size: 16px;
+    
+}
+
+.arrow2 {
+    display: block;
+    margin: 0 auto;
+}
+.arrow2{
+    width: 17px;
+    height: 17px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+}
+.c2_1{
+    display: flex;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    
+}
+.c2_2{
+    display: none;
+}
+/* con3 */
+/* .con3 {
+    position: relative;
+    z-index: 1;
+    max-width: 1440px;
+    margin: auto;
+    padding: 30px 40px 60px 40px;
+    background-color: white;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+.arrow3 {
+    display: block;
+    margin: 0 auto;
+}
+
+.con3 h2 {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1f2230;
+    line-height: 1.3;
+}
+
+.tech3 {
+    width: 1116px;
+    height: 396px;
+    display: flex;
+    justify-content:center;
+    gap: 80px;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 150px;
+    
+    background-color: #e3eef2;
+    border-radius: 30px;
+}
+
+.box3 {
+    width: 480px;
+}
+
+.tags3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tag {
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: white;
+}
+
+.t1 { background-color: #4aa8f0; }
+.t2 { background-color: #ffa24c; }
+.t3 { background-color: #ff6a4d; }
+.t4 { background-color: #4ccf7c; }
+.t5 { background-color: #5ab8f0; }
+.t6 { background-color: #3c5a96; }
+.t7 { background-color: #a98be8; }
+
+.box3 p {
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1f2230;
+    text-decoration: underline;
+}
+
+.con3 .h2_2 {
+    margin-top: 70px;
+}
+
+.row3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.row3_2 {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card3 {
+    width: 200px;
+    padding: 25px 20px;
+    background-color: #e3eef2;
+    border-radius: 20px;
+}
+
+.card3 h3 {
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2230;
+}
+
+.card3 p {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #555;
+    line-height: 1.5;
+} */
+
+@media(max-width:500px){
+   .menu1{
+    display: none;
+   } 
+   .right1 p{
+    display:none ;
+   }
+   .img1{
+    display: inline;
+    margin-right: 15px;
+   }
+   .con2{
+   flex-direction: column;
+   justify-content: center;
+   
+
+   
+   }
+   .box2{
+    width: 380px;
+   }
+   .con2 img {
+    width: 100%;
+   }
+   .box2 h2{
+    text-align: center;
+    font-size: 30px;
+   }
+   .line2{
+    margin-top: 15px;
+    width: 370px;
+   }
+   .box2 p{
+    margin-left: 40px;
+    font-size: 16px;
+    text-align: center;
+   }
+   .btn2{
+    width: 370px;
+    font-size: 20px;
+    margin-bottom: 30px;
+   
+   }
+   .c2_1{
+   display: none;
+   }
+   .c2_2{
+    display: inline;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+   }
+}
