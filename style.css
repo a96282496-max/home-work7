@@ -128,7 +128,7 @@ body{
     display: flex;
     position: absolute;
     margin-top: -560px;
-    margin-left: 275px;
+    margin-left: 265px;
      
 }
 .as{
@@ -143,7 +143,7 @@ body{
 .con4 {
     position: relative;
     z-index: 1;
-    max-width: 1440px;
+    max-width: 1400px;
     margin: auto;
     padding: 60px 40px;
     background-color: white;
@@ -361,8 +361,8 @@ body{
 .con6 {
    
     z-index: 1;
-    margin-top: px;
-    max-width: 1400px;
+   
+    max-width: 1380px;
     margin: auto;
     padding: 60px 90px;
     background-color: white;
@@ -413,6 +413,111 @@ body{
     color: #444;
     line-height: 1.6;
 }
+/* con6 */
+.con7 {
+    max-width: 1200px;
+    margin: auto;
+    /* padding: 60px 40px; */
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+.con7 h2 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+    color: #1f2230;
+}
+
+.i7 {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.a7 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.a7 p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.tb7 {
+    margin-top: 30px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.h7, .r7 {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.h7 {
+    margin-bottom: 15px;
+}
+
+.h7 p {
+    font-size: 11px;
+    font-weight: 500;
+    color: #2fb4f0;
+}
+
+.r7 {
+    height: 40px;
+    margin-top: 6px;
+    border-radius: 10px;
+}
+
+.r7 {
+    background-color: #f2f2f2;
+}
+.b7{
+    font-size: 20px;
+    background-color: white;
+}
+
+.r7 p {
+    font-size: 14px;
+    color: #1f2230;
+}
+
+.s7 {
+    margin-top: 15px;
+    background-color: white !important;
+}
+
+.s7 p {
+    font-weight: 700;
+}
+
+.x7 {
+    width: 50%;
+}
+
+.y7 {
+    width: 30%;
+}
+
+.z7 {
+    width: 25%;
+}
+
+.f7 {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #666;
+}
+
+
 
 
 
@@ -595,6 +700,51 @@ body{
         height: auto;
         padding: 30px 25px;
     }
-  
+    .con7 {
+        padding: 30px 15px;
+    }
+
+    .con7 h2 {
+        font-size: 24px;
+    }
+
+    .i7 {
+        flex-direction: column;
+    }
+
+    .tb7 {
+        padding: 15px 5px;
+    }
+
+    .h7, .r7 {
+        padding: 0 10px;
+    }
+
+    .h7 p {
+        font-size: 9px;
+    }
+
+    .r7 {
+        height: auto;
+        min-height: 40px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .r7 p {
+        font-size: 11px;
+    }
+
+    .x7 {
+        width: 60%;
+    }
+
+    .y7 {
+        width: 27%;
+    }
+
+    .z7 {
+        width: 28%;
+    }
 
 }
